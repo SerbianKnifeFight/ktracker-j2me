@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+MIDlet-Name: KTracker
+MIDlet-Version: 1.3.1
+MIDlet-Vendor: June (SerbianKnifeFight)
+MIDlet-Description: Music tracker for MOD, XM, S3M and IT
+MIDlet-1: KTracker, /icon.png, ktracker.KTracker
+MIDlet-Icon: /icon.png
+MicroEdition-Profile: MIDP-2.0
+MicroEdition-Configuration: CLDC-1.1
+MIDlet-Permissions-Opt: javax.microedition.io.Connector.file.read, javax.microedition.io.Connector.file.write, javax.microedition.io.Connector.http
+Nokia-MIDlet-On-Screen-Keypad: no
